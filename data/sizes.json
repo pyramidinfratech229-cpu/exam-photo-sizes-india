@@ -1,0 +1,226 @@
+{
+  "name": "Exam photo and signature sizes (India)",
+  "publisher": "Zhatpat Tools",
+  "homepage": "https://zhatpattools.com/exam-photo/#preset-sizes",
+  "license": "CC-BY-4.0",
+  "checked": "2026-11-26",
+  "notes": "kb_min/kb_max and sources come from the official notices. tool_preset_px and tool_preset_dpi are the presets used by the Zhatpat Tools resizer, not always stated in the notice.",
+  "rows": [
+    {
+      "exam": "SSC",
+      "document": "Signature",
+      "kb_min": 10,
+      "kb_max": 20,
+      "kb_note": null,
+      "tool_preset_px": "709x236",
+      "tool_preset_dpi": 300,
+      "sources": [
+        {
+          "title": "SSC CGL 2026 notice, para 9.6",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "UPSC",
+      "document": "Photo (photo.jpg)",
+      "kb_min": 20,
+      "kb_max": 200,
+      "kb_note": null,
+      "tool_preset_px": "450x450",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "UPSC photo & signature upload instructions",
+          "url": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "UPSC",
+      "document": "Signature, three signs (signature.jpg)",
+      "kb_min": 20,
+      "kb_max": 100,
+      "kb_note": null,
+      "tool_preset_px": "400x500",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "UPSC photo & signature upload instructions",
+          "url": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "IBPS / SBI",
+      "document": "Photo",
+      "kb_min": 20,
+      "kb_max": 50,
+      "kb_note": null,
+      "tool_preset_px": "200x230",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "IBPS CRP PO/MT-XVI notification, Annexure III",
+          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "IBPS / SBI",
+      "document": "Signature",
+      "kb_min": 10,
+      "kb_max": 20,
+      "kb_note": null,
+      "tool_preset_px": "140x60",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "IBPS CRP PO/MT-XVI notification, Annexure III",
+          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "IBPS / SBI",
+      "document": "Left thumb",
+      "kb_min": 20,
+      "kb_max": 50,
+      "kb_note": null,
+      "tool_preset_px": "240x240",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "IBPS CRP PO/MT-XVI notification, Annexure III",
+          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "IBPS / SBI",
+      "document": "Declaration",
+      "kb_min": 50,
+      "kb_max": 100,
+      "kb_note": null,
+      "tool_preset_px": "800x400",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "IBPS CRP PO/MT-XVI notification, Annexure III",
+          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "RRB",
+      "document": "Signature",
+      "kb_min": 30,
+      "kb_max": 49,
+      "kb_note": null,
+      "tool_preset_px": "280x160",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "RRB CEN 01/2026 notice, para 13.4–13.5",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1780467818641detail_cen_01_2026_eng.pdf/examsDocuments"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "NTA (NEET, JEE, CUET, UGC-NET)",
+      "document": "Photo",
+      "kb_min": 10,
+      "kb_max": 200,
+      "kb_note": null,
+      "tool_preset_px": "350x450",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "NEET (UG) 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf"
+        },
+        {
+          "title": "JEE (Main) 2027",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf"
+        },
+        {
+          "title": "CUET (UG) 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf"
+        },
+        {
+          "title": "UGC-NET Dec 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "NTA (NEET, JEE, CUET, UGC-NET)",
+      "document": "Signature",
+      "kb_min": 10,
+      "kb_max": 50,
+      "kb_note": null,
+      "tool_preset_px": "300x100",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "NEET (UG) 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf"
+        },
+        {
+          "title": "JEE (Main) 2027",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf"
+        },
+        {
+          "title": "CUET (UG) 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf"
+        },
+        {
+          "title": "UGC-NET Dec 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "NTA (NEET only)",
+      "document": "All fingers and both thumbs",
+      "kb_min": 10,
+      "kb_max": 200,
+      "kb_note": null,
+      "tool_preset_px": "800x600",
+      "tool_preset_dpi": 200,
+      "sources": [
+        {
+          "title": "NEET (UG) 2026 bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    },
+    {
+      "exam": "Indian passport",
+      "document": "Photo",
+      "kb_min": 20,
+      "kb_max": 250,
+      "kb_note": "no official limit",
+      "tool_preset_px": "630x810",
+      "tool_preset_dpi": 300,
+      "sources": [
+        {
+          "title": "ICAO photo guidelines, Embassy of India, Manila",
+          "url": "https://eoimanila.gov.in//docs/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf"
+        }
+      ],
+      "checked": "2026-11-26"
+    }
+  ]
+}
